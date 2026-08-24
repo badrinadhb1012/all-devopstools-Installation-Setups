@@ -10,10 +10,10 @@ systemctl enable jenkins
 # normally the tmp size is below 500M , now by using the command we need change to 4gb
 #commands to change
 #df -h --> 
-sudo rm -rf /tmp/* 
-sudo mount -o remount,size=4G /tmp 
+#sudo rm -rf /tmp/* 
+#sudo mount -o remount,size=4G /tmp 
 #After by using df -h command it get tmps value is 4gb.
 #Now restart the jenkins -->
-systemctl restart jenkins 
+#systemctl restart jenkins 
 #check the jenkins --> 
-systemctl status jenkins 
+#systemctl status jenkins 
