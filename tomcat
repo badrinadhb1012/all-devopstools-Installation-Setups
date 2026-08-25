@@ -11,3 +11,10 @@ sed -i '56d' apache-tomcat-9.0.120/conf/tomcat-users.xml
 sed -i '21d' apache-tomcat-9.0.120/webapps/manager/META-INF/context.xml
 sed -i '22d'  apache-tomcat-9.0.120/webapps/manager/META-INF/context.xml
 sh apache-tomcat-9.0.120/bin/startup.sh
+#......................................................................................................................................................
+#if we need to change the port number the process..
+#cd /apache-tomcat-9.0.120/conf/
+#vim server.xml
+#in that connector port i think 71 line in that change portno and restart the server and make sure that port number it will be add security group , 
+#ignore if security group have all traffic permissions.
+#......................................................................................................................................................
