@@ -4,7 +4,7 @@ sudo wget -O /etc/yum.repos.d/jenkins.repo     https://pkg.jenkins.io/rpm-stab
 yum install jenkins -y
 systemctl start jenkins
 systemctl enable jenkins
-#systemctl status jenkins
+systemctl status jenkins
 
 .........................................................................................................................................................
 #After Installation , we get the jenkins dashabord , in that  leftside BUILD EXECUTOR STATUS gets failed in that time we need to increase the tmp size
