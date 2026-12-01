@@ -1,19 +1,19 @@
 #Every time we need to Update the version java and tomcat by offical documentation 
 
 yum install java-21-amazon-corretto -y
-wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.120.tar.gz
-tar -zxvf apache-tomcat-9.0.120.tar.gz
-sed -i '56  a\<role rolename="manager-gui"/>' apache-tomcat-9.0.120/conf/tomcat-users.xml
-sed -i '57  a\<role rolename="manager-script"/>' apache-tomcat-9.0.120/conf/tomcat-users.xml
-sed -i '58  a\<user username="tomcat" password="admin@123" roles="manager-gui, manager-script"/>' apache-tomcat-9.0.120/conf/tomcat-users.xml
-sed -i '59  a\</tomcat-users>' apache-tomcat-9.0.120/conf/tomcat-users.xml
-sed -i '56d' apache-tomcat-9.0.120/conf/tomcat-users.xml
-sed -i '21d' apache-tomcat-9.0.120/webapps/manager/META-INF/context.xml
-sed -i '22d'  apache-tomcat-9.0.120/webapps/manager/META-INF/context.xml
-sh apache-tomcat-9.0.120/bin/startup.sh
+wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz
+tar -zxvf apache-tomcat-9.0.123.tar.gz
+sed -i '56  a\<role rolename="manager-gui"/>' apache-tomcat-9.0.123/conf/tomcat-users.xml
+sed -i '57  a\<role rolename="manager-script"/>' apache-tomcat-9.0.123/conf/tomcat-users.xml
+sed -i '58  a\<user username="tomcat" password="admin@123" roles="manager-gui, manager-script"/>' apache-tomcat-9.0.123/conf/tomcat-users.xml
+sed -i '59  a\</tomcat-users>' apache-tomcat-9.0.123/conf/tomcat-users.xml
+sed -i '56d' apache-tomcat-9.0.123/conf/tomcat-users.xml
+sed -i '21d' apache-tomcat-9.0.123/webapps/manager/META-INF/context.xml
+sed -i '22d'  apache-tomcat-9.0.123/webapps/manager/META-INF/context.xml
+sh apache-tomcat-9.0.123/bin/startup.sh
 #......................................................................................................................................................
 #if we need to change the port number the process..
-#cd /apache-tomcat-9.0.120/conf/
+#cd /apache-tomcat-9.0.123/conf/
 #vim server.xml
 #in that connector port i think 71 line in that change portno and restart the server and make sure that port number it will be add security group , 
 #ignore if security group have all traffic permissions.
